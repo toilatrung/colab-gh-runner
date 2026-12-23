@@ -36,6 +36,7 @@ Toàn bộ job CI chạy trên máy của Google. Trình duyệt trên máy bạ
 | Đường dẫn | Mô tả |
 |---|---|
 | `notebook/colab_github_runner.ipynb` | Notebook chép vào repo, ví dụ `colab/colab_github_runner.ipynb` |
+| `notebook/colab_parallel_runner.ipynb` | Một phiên Colab chạy nhiều runner cùng lúc (`SLOTS`, mặc định 3). Repo phải tách cổng và kho buildah theo `CI_SLOT` |
 | `examples/.github/workflows/ci-colab.yml` | Workflow mẫu, `runs-on: [self-hosted, colab]` |
 | `webapp/server.py` | Server và giao diện giám sát, chỉ dùng thư viện chuẩn của Python |
 | `webapp/colab_driver.py` | Dùng Playwright mở Colab rồi Run all |
